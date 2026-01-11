@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Giỏ hàng | KHOI SHOP</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+<div class="container my-5">
+  <h3>Giỏ hàng</h3>
+
+  <div class="table-responsive">
+    <table class="table text-center">
+      <thead>
+        <tr>
+          <th>SP</th>
+          <th>Giá</th>
+          <th>Số lượng</th>
+          <th>Thành tiền</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>iPhone 15</td>
+          <td class="price">25000000</td>
+          <td>
+            <input type="number" value="1" min="1" class="qty" onchange="updateTotal()">
+          </td>
+          <td class="total">25000000</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4 class="text-end">
+    Tổng thanh toán: <span id="grandTotal">25.000.000</span> đ
+  </h4>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
